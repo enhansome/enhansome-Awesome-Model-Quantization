@@ -258,7 +258,7 @@
                 "open_issues": 128,
                 "owner": "bitsandbytes-foundation",
                 "repo": "bitsandbytes",
-                "stars": 8557,
+                "stars": 8558,
                 "topics": [
                   "llm",
                   "machine-learning",
@@ -285,7 +285,7 @@
                 "open_issues": 197,
                 "owner": "mit-han-lab",
                 "repo": "llm-awq",
-                "stars": 3668,
+                "stars": 3667,
                 "topics": []
               },
               "first_seen": "2026-08-29T01:44:55.516Z"
@@ -306,7 +306,7 @@
                 "open_issues": 27,
                 "owner": "IST-DASLab",
                 "repo": "gptq",
-                "stars": 2401,
+                "stars": 2402,
                 "topics": []
               },
               "first_seen": "2026-08-29T01:44:55.516Z"
@@ -449,7 +449,7 @@
                 "open_issues": 31,
                 "owner": "facebookresearch",
                 "repo": "SpinQuant",
-                "stars": 444,
+                "stars": 445,
                 "topics": []
               },
               "first_seen": "2026-09-11T20:56:53.740Z"
@@ -519,7 +519,7 @@
                 "open_issues": 210,
                 "owner": "artidoro",
                 "repo": "qlora",
-                "stars": 11075,
+                "stars": 11076,
                 "topics": []
               },
               "first_seen": "2026-08-29T01:44:55.516Z"
@@ -633,7 +633,7 @@
                 "open_issues": 385,
                 "owner": "microsoft",
                 "repo": "BitNet",
-                "stars": 42507,
+                "stars": 42525,
                 "topics": []
               },
               "first_seen": "2026-09-11T20:56:53.740Z"
@@ -1092,7 +1092,7 @@
                 "open_issues": 7,
                 "owner": "jy-yuan",
                 "repo": "KIVI",
-                "stars": 440,
+                "stars": 441,
                 "topics": [
                   "inference",
                   "large-language-models",
@@ -1697,7 +1697,7 @@
                 "open_issues": 128,
                 "owner": "bitsandbytes-foundation",
                 "repo": "bitsandbytes",
-                "stars": 8557,
+                "stars": 8558,
                 "topics": [
                   "llm",
                   "machine-learning",
@@ -1940,7 +1940,7 @@
                 "open_issues": 135,
                 "owner": "hao-ai-lab",
                 "repo": "FastVideo",
-                "stars": 4862,
+                "stars": 4863,
                 "topics": [
                   "diffusers",
                   "diffusion-models",
@@ -1964,11 +1964,11 @@
                 "id": 1013493454,
                 "language": "Python",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-27T13:34:59Z",
-                "open_issues": 67,
+                "last_commit": "2026-11-28T02:05:59Z",
+                "open_issues": 68,
                 "owner": "Tencent",
                 "repo": "AngelSlim",
-                "stars": 1845,
+                "stars": 1848,
                 "topics": [
                   "audio",
                   "deepseek",
@@ -1999,11 +1999,11 @@
                 "id": 1013493454,
                 "language": "Python",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-27T13:34:59Z",
-                "open_issues": 67,
+                "last_commit": "2026-11-28T02:05:59Z",
+                "open_issues": 68,
                 "owner": "Tencent",
                 "repo": "AngelSlim",
-                "stars": 1845,
+                "stars": 1848,
                 "topics": [
                   "audio",
                   "deepseek",
@@ -2034,11 +2034,11 @@
                 "id": 1098655755,
                 "language": "Python",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-22T12:13:36Z",
+                "last_commit": "2026-11-28T20:02:42Z",
                 "open_issues": 0,
                 "owner": "SamsungLabs",
                 "repo": "LittleBit",
-                "stars": 961,
+                "stars": 976,
                 "topics": []
               },
               "first_seen": "2026-10-19T22:20:04.031Z"
@@ -4068,7 +4068,7 @@
                 "open_issues": 385,
                 "owner": "microsoft",
                 "repo": "BitNet",
-                "stars": 42507,
+                "stars": 42525,
                 "topics": []
               },
               "first_seen": "2026-09-11T20:56:53.740Z"
@@ -4089,7 +4089,7 @@
                 "open_issues": 223,
                 "owner": "thu-ml",
                 "repo": "SageAttention",
-                "stars": 4026,
+                "stars": 4027,
                 "topics": [
                   "attention",
                   "cuda",
@@ -4150,11 +4150,11 @@
                 "id": 1098655755,
                 "language": "Python",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-22T12:13:36Z",
+                "last_commit": "2026-11-28T20:02:42Z",
                 "open_issues": 0,
                 "owner": "SamsungLabs",
                 "repo": "LittleBit",
-                "stars": 961,
+                "stars": 976,
                 "topics": []
               },
               "first_seen": "2026-10-19T22:20:04.031Z"
@@ -4222,7 +4222,7 @@
                 "open_issues": 31,
                 "owner": "facebookresearch",
                 "repo": "SpinQuant",
-                "stars": 444,
+                "stars": 445,
                 "topics": []
               },
               "first_seen": "2026-09-11T20:56:53.740Z"
@@ -5181,6 +5181,27 @@
             },
             {
               "node_type": "item",
+              "title": "[ICCV",
+              "description": "] Allowing Oscillation Quantization: Overcoming Solution Space Limitation in Low Bit-Width Quantization [code]",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "Allowing Oscillation Quantization: Overcoming Solution Space Limitation in Low Bit-Width Quantization",
+                "homepage": null,
+                "id": 1008832725,
+                "language": "Python",
+                "license": null,
+                "last_commit": "2025-06-26T08:24:21Z",
+                "open_issues": 0,
+                "owner": "muzenc",
+                "repo": "AOQ",
+                "stars": 7,
+                "topics": []
+              },
+              "first_seen": "2026-11-17T01:51:14.360Z"
+            },
+            {
+              "node_type": "item",
               "title": "[AAAI",
               "description": "] Thinking in Granularity: Dynamic Quantization for Image Super-Resolution by Intriguing Multi-Granularity Clues [code]",
               "children": [],
@@ -5226,27 +5247,6 @@
                 ]
               },
               "first_seen": "2026-08-29T01:44:55.516Z"
-            },
-            {
-              "node_type": "item",
-              "title": "[ICCV",
-              "description": "] Allowing Oscillation Quantization: Overcoming Solution Space Limitation in Low Bit-Width Quantization [code]",
-              "children": [],
-              "repo_info": {
-                "archived": false,
-                "description": "Allowing Oscillation Quantization: Overcoming Solution Space Limitation in Low Bit-Width Quantization",
-                "homepage": null,
-                "id": 1008832725,
-                "language": "Python",
-                "license": null,
-                "last_commit": "2025-06-26T08:24:21Z",
-                "open_issues": 0,
-                "owner": "muzenc",
-                "repo": "AOQ",
-                "stars": 6,
-                "topics": []
-              },
-              "first_seen": "2026-11-17T01:51:14.360Z"
             },
             {
               "node_type": "item",
@@ -5355,7 +5355,7 @@
                 "open_issues": 385,
                 "owner": "microsoft",
                 "repo": "BitNet",
-                "stars": 42507,
+                "stars": 42525,
                 "topics": []
               },
               "first_seen": "2026-09-11T20:56:53.740Z"
@@ -5376,7 +5376,7 @@
                 "open_issues": 197,
                 "owner": "mit-han-lab",
                 "repo": "llm-awq",
-                "stars": 3668,
+                "stars": 3667,
                 "topics": []
               },
               "first_seen": "2026-08-29T01:44:55.516Z"
@@ -5622,7 +5622,7 @@
                 "open_issues": 7,
                 "owner": "jy-yuan",
                 "repo": "KIVI",
-                "stars": 440,
+                "stars": 441,
                 "topics": [
                   "inference",
                   "large-language-models",
@@ -6296,11 +6296,11 @@
                 "id": 235860204,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-28T01:16:16Z",
-                "open_issues": 1589,
+                "last_commit": "2026-11-28T23:33:14Z",
+                "open_issues": 1586,
                 "owner": "deepspeedai",
                 "repo": "DeepSpeed",
-                "stars": 43366,
+                "stars": 43374,
                 "topics": [
                   "billion-parameters",
                   "compression",
@@ -6335,7 +6335,7 @@
                 "open_issues": 210,
                 "owner": "artidoro",
                 "repo": "qlora",
-                "stars": 11075,
+                "stars": 11076,
                 "topics": []
               },
               "first_seen": "2026-08-29T01:44:55.516Z"
@@ -6395,7 +6395,7 @@
                 "open_issues": 27,
                 "owner": "IST-DASLab",
                 "repo": "gptq",
-                "stars": 2401,
+                "stars": 2402,
                 "topics": []
               },
               "first_seen": "2026-08-29T01:44:55.516Z"
@@ -7105,11 +7105,11 @@
                 "id": 235860204,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-28T01:16:16Z",
-                "open_issues": 1589,
+                "last_commit": "2026-11-28T23:33:14Z",
+                "open_issues": 1586,
                 "owner": "deepspeedai",
                 "repo": "DeepSpeed",
-                "stars": 43366,
+                "stars": 43374,
                 "topics": [
                   "billion-parameters",
                   "compression",
@@ -7144,7 +7144,7 @@
                 "open_issues": 128,
                 "owner": "bitsandbytes-foundation",
                 "repo": "bitsandbytes",
-                "stars": 8557,
+                "stars": 8558,
                 "topics": [
                   "llm",
                   "machine-learning",
@@ -7171,7 +7171,7 @@
                 "open_issues": 128,
                 "owner": "bitsandbytes-foundation",
                 "repo": "bitsandbytes",
-                "stars": 8557,
+                "stars": 8558,
                 "topics": [
                   "llm",
                   "machine-learning",
@@ -7295,27 +7295,6 @@
             },
             {
               "node_type": "item",
-              "title": "[ICLR",
-              "description": "] QDrop: Randomly Dropping Quantization for Extremely Low-bit Post-Training Quantization [code]",
-              "children": [],
-              "repo_info": {
-                "archived": false,
-                "description": "The official PyTorch implementation of the ICLR2022 paper, QDrop: Randomly Dropping Quantization for Extremely Low-bit Post-Training Quantization",
-                "homepage": null,
-                "id": 457373874,
-                "language": "Python",
-                "license": "MIT",
-                "last_commit": "2025-09-23T13:31:08Z",
-                "open_issues": 0,
-                "owner": "wimh966",
-                "repo": "QDrop",
-                "stars": 136,
-                "topics": []
-              },
-              "first_seen": "2026-08-29T01:44:55.516Z"
-            },
-            {
-              "node_type": "item",
               "title": "[NeurIPS",
               "description": "] Optimal Brain Compression: A Framework for Accurate Post-Training Quantization and Pruning [code]",
               "children": [],
@@ -7330,6 +7309,27 @@
                 "open_issues": 4,
                 "owner": "IST-DASLab",
                 "repo": "OBC",
+                "stars": 137,
+                "topics": []
+              },
+              "first_seen": "2026-08-29T01:44:55.516Z"
+            },
+            {
+              "node_type": "item",
+              "title": "[ICLR",
+              "description": "] QDrop: Randomly Dropping Quantization for Extremely Low-bit Post-Training Quantization [code]",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "The official PyTorch implementation of the ICLR2022 paper, QDrop: Randomly Dropping Quantization for Extremely Low-bit Post-Training Quantization",
+                "homepage": null,
+                "id": 457373874,
+                "language": "Python",
+                "license": "MIT",
+                "last_commit": "2025-09-23T13:31:08Z",
+                "open_issues": 0,
+                "owner": "wimh966",
+                "repo": "QDrop",
                 "stars": 136,
                 "topics": []
               },
@@ -8370,7 +8370,7 @@
                 "open_issues": 108,
                 "owner": "huawei-noah",
                 "repo": "Pretrained-Language-Model",
-                "stars": 3167,
+                "stars": 3168,
                 "topics": [
                   "knowledge-distillation",
                   "large-scale-distributed",
@@ -8397,7 +8397,7 @@
                 "open_issues": 108,
                 "owner": "huawei-noah",
                 "repo": "Pretrained-Language-Model",
-                "stars": 3167,
+                "stars": 3168,
                 "topics": [
                   "knowledge-distillation",
                   "large-scale-distributed",
@@ -9912,7 +9912,7 @@
                 "open_issues": 128,
                 "owner": "bitsandbytes-foundation",
                 "repo": "bitsandbytes",
-                "stars": 8557,
+                "stars": 8558,
                 "topics": [
                   "llm",
                   "machine-learning",
@@ -9936,10 +9936,10 @@
                 "language": "Python",
                 "license": "Apache-2.0",
                 "last_commit": "2026-11-27T21:24:58Z",
-                "open_issues": 173,
+                "open_issues": 174,
                 "owner": "vllm-project",
                 "repo": "llm-compressor",
-                "stars": 3998,
+                "stars": 3999,
                 "topics": [
                   "compression",
                   "quantization"
@@ -9959,11 +9959,11 @@
                 "id": 790916393,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-28T01:19:41Z",
-                "open_issues": 603,
+                "last_commit": "2026-11-28T21:25:29Z",
+                "open_issues": 618,
                 "owner": "NVIDIA",
                 "repo": "Model-Optimizer",
-                "stars": 5684,
+                "stars": 5685,
                 "topics": []
               },
               "first_seen": "2026-09-11T20:56:53.740Z"
@@ -10049,7 +10049,7 @@
                 "open_issues": 39,
                 "owner": "qualcomm",
                 "repo": "aimet",
-                "stars": 2751,
+                "stars": 2752,
                 "topics": [
                   "auto-ml",
                   "compression",
@@ -10117,11 +10117,11 @@
                 "id": 612354784,
                 "language": "C++",
                 "license": "MIT",
-                "last_commit": "2026-11-28T01:08:08Z",
-                "open_issues": 2666,
+                "last_commit": "2026-11-28T23:31:31Z",
+                "open_issues": 2677,
                 "owner": "ggml-org",
                 "repo": "llama.cpp",
-                "stars": 136450,
+                "stars": 136504,
                 "topics": [
                   "ggml"
                 ]
@@ -10140,11 +10140,11 @@
                 "id": 599547518,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-28T00:56:47Z",
-                "open_issues": 11287,
+                "last_commit": "2026-11-28T21:06:02Z",
+                "open_issues": 11290,
                 "owner": "vllm-project",
                 "repo": "vllm",
-                "stars": 97715,
+                "stars": 97775,
                 "topics": [
                   "amd",
                   "blackwell",
@@ -10182,11 +10182,11 @@
                 "id": 679366051,
                 "language": "Python",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-28T01:03:41Z",
-                "open_issues": 2065,
+                "last_commit": "2026-11-28T23:14:16Z",
+                "open_issues": 2075,
                 "owner": "NVIDIA",
                 "repo": "TensorRT-LLM",
-                "stars": 15146,
+                "stars": 15151,
                 "topics": [
                   "blackwell",
                   "cuda",
@@ -10213,7 +10213,7 @@
                 "open_issues": 367,
                 "owner": "NVIDIA",
                 "repo": "TransformerEngine",
-                "stars": 3619,
+                "stars": 3621,
                 "topics": [
                   "cuda",
                   "deep-learning",
@@ -10275,7 +10275,7 @@
                 "open_issues": 385,
                 "owner": "microsoft",
                 "repo": "BitNet",
-                "stars": 42507,
+                "stars": 42525,
                 "topics": []
               },
               "first_seen": "2026-09-11T20:56:53.740Z"
@@ -10320,10 +10320,10 @@
                 "language": "C++",
                 "license": "NOASSERTION",
                 "last_commit": "2026-11-26T15:11:17Z",
-                "open_issues": 1331,
+                "open_issues": 1332,
                 "owner": "Tencent",
                 "repo": "ncnn",
-                "stars": 24109,
+                "stars": 24110,
                 "topics": [
                   "android",
                   "arm-neon",
@@ -10435,7 +10435,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T01:26:54.520Z",
+    "last_updated": "2026-11-28T23:39:24.653Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated collection of papers, benchmarks, surveys, and tools for model quantization, covering low-bit networks, LLMs, multimodal and generative models, vector and lattice quantization, and efficient deployment.",
@@ -10447,7 +10447,7 @@
       "open_issues": 6,
       "owner": "AI-Efficiency",
       "repo": "Awesome-Model-Quantization",
-      "stars": 2474,
+      "stars": 2473,
       "topics": [
         "awesome",
         "awesome-list",
